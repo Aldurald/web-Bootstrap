@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>TechFest 2025</title>
+    <link rel="stylesheet" href="css/style.css"/>
+
+<!-- ================ BOOSTTRAP LINK ================ -->
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-offset="80" tabindex="0">
+
+<!-- ================ MENÚ ================ -->
+<header class="d-flex justify-content-between align-items-center sticky-top bg-dark text-white py-2">
+    
+  <!-- Bloque izquierdo -->
+  <div class="d-flex align-items-center gap-2">
+    <h1 class="m-0 px-3">TechFest 2025</h1>
+    <i class="bi bi-rocket-takeoff-fill fs-2"></i>
+  </div>
+
+  <!-- Bloque derecho -->
+  <nav id="navbar-example2" class="navbar px-3">
+    <ul class="nav nav-pills">
+      <li class="nav-item">
+        <a class="nav-link active" aria-current="page" href="#cabecera">Principal</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#pont">Ponentes</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#formu">Regístrate</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#plazas">Plazas</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#galeria">Galeria</a>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+
+    <main>
+<!-- ================ HERO SECTION / CABECERA  ================ -->
+      <section class="container-fluid cabecera">
+        <div class="col-12 container-fluid">
+          <div class="centrado">
+            <h2 class="fs-1 mb-3">🚀TechFest Ridículo 2025</h2>
+            <button
+            type="button"
+            class="btn btn-primary"
+            data-bs-toggle="modal"
+            data-bs-target="#exampleModal">
+            Regístrate
+          </button>
+          </div>
+        
+
+<!-- ================ BOTON TRIGGER ================ -->
+          
+
+<!-- ================ MODAL BOTON TRIGGER ================ -->
+          <div
+            class="modal fade"
+            id="exampleModal"
+            tabindex="-1"
+            aria-labelledby="exampleModalLabel"
+            aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h3 class="modal-title fs-5 text-secondary" id="exampleModalLabel">
+                    Ingresa tus datos aqui
+                  </h1>
+                  <button
+                    type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal"
+                    aria-label="Close"
+                  ></button>
+                </div>
+                <div class="modal-body text-secondary">¡Plazas limitadas! Regístrate en el siguiente formulario</div>
+                <div class="modal-footer">
+                  <button
+                    type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal"
+                  >
+                    Cerrar
+                  </button>
+                  <button type="button" class="btn btn-primary">
+                    Registro
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    <!-- ================ CARDS / PONENTES ================ -->
+
+      <section class="container mt-5 mb-5" id="pont">
+        <h2 class="text-center mt-5 mb-5">Nuestros ponentes</h2>
+        <div class="row bg-white border border-secondary-subtle shadow-sm p-4">
+          <div class="col">
+            <div class="card" style="width: 18rem">
+              <img src="img/Alberto.jpg" class="card-img-top" alt="Pixel Perez"/>
+              <div class="card-body">
+                <h5 class="card-title">Pixel Perez</h5>
+                <p class="card-text">Pixel Pérez es graduado en ingeniería informática por la prestigiosa Universidad de Jarvar. Con más de 20 años de experiencia en proyectos que ni él mismo sabe explicar, se considera pionero en crear problemas tecnológicos para luego vender soluciones.</p>
+              </div>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item">Inventor del cargador universal que nunca encaja.</li>
+                <li class="list-group-item">Autor del best seller: “404 razones para fallar”</li>
+              </ul>
+              <div class="card-body text-center">
+                <a href="https://www.linkedin.com/" class="card-link"><i class="bi bi-linkedin fs-2"></i></a>
+                <a href="https://www.instagram.com/" class="card-link"><i class="bi bi-instagram fs-2"></i></a>
+                <a href="https://pointerpointer.com/" class="card-link"><i class="bi bi-whatsapp fs-2"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card" style="width: 18rem">
+              <img src="img/Sara.jpg" class="card-img-top" alt="Sara" />
+              <div class="card-body">
+                <h5 class="card-title">Ana “Cloud” García</h5>
+                <p class="card-text">Ana es ingeniera en telecomunicaciones y gurú de la nube, aunque todavía no ha explicado por qué se moja cuando llueve. Conocida por hablar en siglas que nadie entiende, asegura que todo puede ser “migrado a la nube”… incluso tu abuela.</p>
+              </div>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item">Experta en perder archivos “para siempre” en la nube.</li>
+                <li class="list-group-item">Creadora del podcast: “Lo subí pero no sé dónde está”.</li>
+              </ul class=>
+              <div class="card-body text-center">
+                <a href="https://www.linkedin.com/" class="card-link"><i class="bi bi-linkedin  fs-2"></i></a>
+                <a href="https://www.instagram.com/" class="card-link"><i class="bi bi-instagram fs-2"></i></a>
+                <a href="https://pointerpointer.com/" class="card-link"><i class="bi bi-whatsapp fs-2"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card" style="width: 18rem">
+              <img src="img/Puid.jpg" class="card-img-top" alt="Puidgdemont" />
+              <div class="card-body">
+                <h5 class="card-title">Ramón Puigdemont</h5>
+                <p class="card-text">Ramón es experto en inteligencia artificial, aunque la suya parece bastante sospechosa. Ha entrenado a más de 300 chatbots que insisten en recomendarle pizza a cualquier pregunta.Defiende que la IA no va a quitarnos el trabajo… solo nos lo va a corregir.</p>
+              </div>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item">Programador del famoso bot que decía “yo qué sé” a todo.</li>
+                <li class="list-group-item">Creador de un algoritmo para detectar si tu gato te ignora.</li>
+              </ul>
+              <div class="card-body text-center">
+                <a href="https://www.linkedin.com/" class="card-link"><i class="bi bi-linkedin fs-2"></i></a>
+                <a href="https://www.instagram.com/" class="card-link"><i class="bi bi-instagram fs-2"></i></a>
+                <a href="https://pointerpointer.com/" class="card-link"><i class="bi bi-whatsapp fs-2"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+    <!-- ================ FORMULARIO ================ -->
+
+    <section class="container formulario mt-5 mb-5" id="formu">
+      <h2 class="text-center">Nuestro formulario</h2>
+      <form class="bg-white border border-secondary-subtle shadow-sm p-4">
+        <div class="mb-3">
+          <label for="exampleInputEmail1" class="form-label">Email</label>
+          <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+          <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+        </div>
+        <div class="mb-3">
+          <label for="exampleInputPassword1" class="form-label">Contraseña</label>
+          <input type="password" class="form-control" id="exampleInputPassword1">
+        </div>
+        <div class="mb-3 form-check">
+          <input type="checkbox" class="form-check-input" id="exampleCheck1">
+          <label class="form-check-label" for="exampleCheck1">Acepto las condiciones de uso</label>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar</button>
+      </form>
+    </section>
+
+    <!-- ================ PLAZAS ================ -->
+     <h2 class="text-center mb-5 mt-5 ">Plazas disponibles</h2>
+      <section  id="plazas" class="container mt-5 mb-5">
+        <div class="row">
+          <div class="col">
+            <table class="table">
+            <thead class="table-light">
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">Ponencia</th>
+                <th scope="col">Hora</th>
+                <th scope="col">Plazas</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">1</th>
+                <td>¿Donde van los archivos de la nube cuando llueve?</td>
+                <td>10:30</td>
+                <td>
+                  <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar bg-success" style="width: 15%">15%</div>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">2</th>
+                <td>Ventajas y riesgos de borrar la carpeta system32</td>
+                <td>12:05</td>
+                <td>
+                  <div class="progress" role="progressbar" aria-label="Warning example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar bg-warning" style="width: 45%">45%</div>
+                 </div>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">3</th>
+                <td>Ratones:¿De plástico o con bigotes?</td>
+                <td>14:00</td>
+                <td>
+                    <div class="progress" role="progressbar" aria-label="Danger example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+                    <div class="progress-bar bg-danger" style="width: 75%">75%</div>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          </div>
+        </div>
+
+      </section>
+    
+    <!-- ================ GALERIA ================ -->
+
+      <section id="galeria">
+        <div  class="container text-center mt-5 mb-5">
+          <h2 class="text-center mb-5 mt-5">Galeria de fotos</h2>
+          <div
+          id="carouselExampleAutoplaying"
+          class="carousel slide"
+          data-bs-ride="carousel">
+          <div class="carousel-inner w-100">
+            <div class="carousel-item active">
+              <img
+              src="img/conferencia1.png"
+              class="d-block w-100 h-100"
+              alt="Presentacion coferencia tecnologica"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+              src="img/conferencia2.png"
+              class="d-block w-100 h-100"
+              alt="Ponencia"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+              src="img/conferencia3.png"
+              class="d-block w-100 h-100"
+              alt="Publico de la ponecia"
+              />
+            </div>
+          </div>
+          <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleAutoplaying"
+          data-bs-slide="prev">
+          <span
+          class="carousel-control-prev-icon"
+          aria-hidden="true">
+        </span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+      class="carousel-control-next"
+      type="button"
+      data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="next">
+      <span
+      class="carousel-control-next-icon"
+      aria-hidden="true"
+      ></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+    </div>
+    </div>
+    </section>
+  </main>
+
+<!-- FOOTER -->
+    <footer class="container-fluid bg-dark text-white">
+      <div class="row text-center">
+        <div class="col">
+          <h2>Contacto</h2>
+          <form>
+            <div class="mb-3">
+              <label for="exampleInputEmail1" class="form-label">Email</label>
+              <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+              <div id="emailHelp" class="form-text">Techfest nunca te pedirá información comprometida</div>
+            </div>
+            <div class="mb-3">
+              <label for="exampleInputPassword1" class="form-label">Contraseña</label>
+              <input type="password" class="form-control" id="exampleInputPassword1">
+            </div>
+            <button type="submit" class="mt-2 mb-2 btn btn-primary">Enviar</button>
+          </form>
+          <ul class="list-inline mt-2 mb-2">
+            <li class="list-unstyled list-inline-item"><a href="#"></a><i class="bi bi-facebook fs-2 "></i></li>
+            <li class="list-unstyled list-inline-item"><a href="#"></a><i class="bi bi-twitter fs-2"></i></li>
+            <li class="list-unstyled list-inline-item"><a href="#"></a><i class="bi bi-linkedin fs-2"></i></li>
+          </ul>
+          <p>Realizado por Manuel García López, 2025</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+Diseña la landing page de un evento tecnológico 
+Objetivo: Crear una página web responsiva utilizando Bootstrap 5 que promocione un evento (ej. TechFest 2025 u otro evento de libre elección).
+Requisitos del ejercicio
+Estructura general
+
+Navbar fija en la parte superior con logo y enlaces de navegación (Inicio, Ponentes, Programa, Registro, Contacto).
+
+Sección principal o “Hero section" con una imagen de fondo y un texto principal con un botón de Call to Action ("Regístrate ahora"). (nota: el carrusel utilizarlo más abajo en otra sección)
+
+Secciones obligatorias
+
+Ponentes: Grid de tarjetas (cards de Bootstrap) con foto, nombre, especialidad y enlaces a redes sociales.
+
+Programa: Tabla o lista con los horarios de las charlas y talleres.
+
+Registro: Formulario con validación (nombre, email, selección de taller preferido, checkbox de aceptación de condiciones).
+
+Contacto: Footer con enlaces a redes sociales y un formulario de contacto básico.
+
+Uso de un carousel para mostrar imágenes del evento.
+
+Integración de un modal que se abra al pulsar el botón "Regístrate ahora".
+
+Uso de badges o progress bars para indicar número de plazas disponibles o porcentaje de aforo ocupado.
+
+Añadir un scrollspy para que el menú de navegación sobresalga la sección activa al hacer scroll.
+
+Estilo y personalización
+
+usar las utilidades de Bootstrap (espaciado, tipografía, colores).
+
+Personalización de estilos con CSS propio

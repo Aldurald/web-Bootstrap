@@ -1,0 +1,26 @@
+html{
+    scroll-padding-top:120px;
+}
+
+
+
+body{
+    background-color: #dee9ec !important;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+
+
+
+
+.centrado{
+    padding-top: 10%;
+}
+
+
+.cabecera{
+    background-image: url(../img/cabecera.jpg);
+    height: 500px;
+    text-align: center;
+    color:white;
+}
